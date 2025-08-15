@@ -84,16 +84,13 @@ function App() {
         
         {/* Profile Image Container - Positioned at border */}
         <div className="absolute left-1/2 transform -translate-x-1/2 -top-20 z-20" style={{pointerEvents: 'none'}}>
-          <div className="w-40 h-40 rounded-full border-6 border-amber-400 bg-gray-200 overflow-hidden shadow-2xl animate-float animate-glow">
-            <img 
+          <div className="w-40 h-40 rounded-full border-6 border-amber-400 bg-gray-200 overflow-hidden shadow-2xl animate-float">
+            <img
               src={himanchalKaushale}
-              alt="Profile" 
+              alt="Profile"
               className="w-full h-full object-cover object-center"
             />
           </div>
-          {/* Decorative rings around profile */}
-          <div className="absolute inset-0 w-40 h-40 rounded-full border-2 border-amber-400/20 animate-spin"></div>
-          <div className="absolute inset-0 w-48 h-48 rounded-full border border-amber-400/10 animate-spin" style={{animationDirection: 'reverse', animationDuration: '4s'}}></div>
         </div>
 
         {/* Name and Title */}
