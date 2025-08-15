@@ -5,6 +5,7 @@ module.exports = {
   ],
   theme: {
     extend: {
+      // Custom font family for the portfolio
       fontFamily: {
         'inter': ['Inter', 'sans-serif'],
       },
