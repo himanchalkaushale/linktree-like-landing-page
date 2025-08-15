@@ -2,6 +2,9 @@
   "name": "himanchal-portfolio",
   "version": "0.1.0",
   "private": true,
+  "description": "A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS",
+  "keywords": ["portfolio", "react", "typescript", "tailwind", "developer"],
+  "author": "Himanchal Kaushale",
   "dependencies": {
     "@types/node": "^16.18.0",
     "@types/react": "^18.2.0",
