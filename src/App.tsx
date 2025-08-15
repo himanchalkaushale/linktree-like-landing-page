@@ -25,6 +25,7 @@ function App() {
     window.open('mailto:himanchalkaushale432@gmail.com', '_blank');
   };
 
+  // Decorative dot pattern component for top section
   const DotPattern = () => (
     <div className="absolute">
       <div className="grid grid-cols-3 gap-2">
