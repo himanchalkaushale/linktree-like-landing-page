@@ -1,6 +1,7 @@
 import React from 'react';
 import { Linkedin, Github, User, MessageCircle, Mail } from 'lucide-react';
 
+// Main portfolio component with animated elements and social links
 function App() {
   const handleButtonClick = (type: string) => {
     switch (type) {
