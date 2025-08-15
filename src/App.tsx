@@ -1,5 +1,6 @@
 import React from 'react';
 import { Linkedin, Github, User, MessageCircle, Mail } from 'lucide-react';
+import himanchalKaushale from './himanchal-kaushale.jpg';
 
 // Main portfolio component with animated elements and social links
 function App() {
@@ -38,6 +39,14 @@ function App() {
 
 
 
+ const LinePattern = () => (
+   <div className="absolute inset-0 flex items-center justify-center">
+     <div className="w-1/2 h-px bg-black opacity-20"></div>
+   </div>
+ );
+
+
+
   const AnimatedGradient = () => (
     <div className="absolute inset-0 bg-gradient-to-br from-amber-400/10 via-transparent to-amber-400/5 animate-pulse-custom z-0"></div>
   );
@@ -61,7 +70,11 @@ function App() {
         <div className="absolute top-8 right-8">
           <DotPattern />
         </div>
-      </div>
+       <LinePattern />
+     </div>
+     <div className="relative">
+       <div className="absolute inset-x-0 -top-8 h-16 bg-black" style={{clipPath: 'polygon(0 100%, 100% 100%, 100% 0, 0 0)'}}></div>
+     </div>
 
       {/* Main Black Section */}
       <div className="bg-black min-h-[600px] pt-32 pb-16 px-6 relative">
@@ -73,7 +86,7 @@ function App() {
         <div className="absolute left-1/2 transform -translate-x-1/2 -top-20 z-20" style={{pointerEvents: 'none'}}>
           <div className="w-40 h-40 rounded-full border-6 border-amber-400 bg-gray-200 overflow-hidden shadow-2xl animate-float animate-glow">
             <img 
-              src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" 
+              src={himanchalKaushale}
               alt="Profile" 
               className="w-full h-full object-cover object-center"
             />
