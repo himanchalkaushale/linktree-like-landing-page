@@ -2,6 +2,9 @@
 
 A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS.
 
+## 🚀 Live Demo
+Visit the live portfolio at: [Coming Soon]
+
 ## Features
 
 - 🎨 Modern and clean design with amber and black color scheme
